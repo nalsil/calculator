@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter run:*)",
+      "Bash(start ms-settings:developers)",
+      "Bash(nc:*)",
+      "Bash(git log:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nAdd Flutter calculator app with unit converter\n\nImplemented features:\n- Basic calculator with expression display\n- Scientific calculator with advanced functions\n- Unit converter supporting 8 categories (길이, 면적, 부피, 온도, 무게, 속도, 시간, 데이터)\n- Mouse drag scrolling for category selection\n- Responsive layout without overflow errors\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
